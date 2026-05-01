@@ -1,0 +1,43 @@
+<!DOCTYPE 2.0>
+<book language="english">
+    <metadata>
+        <book-name>Introduction to HTML</book-name>
+        <authors>
+            <author>
+                <firstname>Kian</firstname>
+                <lastname>Attar</lastname>
+            </author>
+        </authors>
+    </metadata>
+
+    <content>
+        <chapters>
+            <chapter>
+                <number>1</number>
+                <title>What is HTML?</title>
+                <text>
+                    HTML stands for HyperText Markup Language. It is the standard language
+                    used to create and structure content on the web. Every webpage you visit — whether it's
+                    a news article, a shopping site, or a social media feed — is built on HTML.
+
+                    HTML is not a programming language. It does not contain logic, loops, or conditions.
+                    Its only job is to describe the structure of a document: what is a heading,
+                    what is a paragraph, what is a list, what is an image.
+                </text>
+            </chapter>
+
+            <chapter>
+                <number>2</number>
+                <title>How It Works</title>
+                <text>
+                    HTML works by wrapping content inside tags. A tag is a label wrapped
+                    in angle brackets. Most tags come in pairs — an opening tag and a closing tag — with the
+                    content sitting between them.
+
+                    The browser reads these tags and uses them to decide how to display the content.
+                    It does not show the tags themselves — only the content inside them.
+                </text>
+            </chapter>
+        </chapters>
+    </content>
+</book>

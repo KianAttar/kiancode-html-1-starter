@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An introduction to HTML — what it is, why it exists, and how it works.">
+    <meta name="author" content="Kian Attar">
+    <title>Introduction to HTML</title>
+</head>
+
+<body>
+    <header>
+        <h1>Introduction to HTML</h1>
+        <p>The language that structures the web.</p>
+    </header>
+
+    <nav>
+        <a href="#what-is-html">What is HTML?</a> |
+        <a href="#how-it-works">How It Works</a> |
+        <a href="#key-concepts">Key Concepts</a> |
+        <a href="#resources">Resources</a>
+    </nav>
+
+    <main>
+
+        <section id="what-is-html">
+            <h2>What is HTML?</h2>
+            <p>
+                HTML stands for <strong>HyperText Markup Language</strong>. It is the standard language
+                used to create and structure content on the web. Every webpage you visit — whether it's
+                a news article, a shopping site, or a social media feed — is built on HTML.
+            </p>
+            <p>
+                HTML is not a programming language. It does not contain logic, loops, or conditions.
+                Its only job is to describe the <em>structure</em> of a document: what is a heading,
+                what is a paragraph, what is a list, what is an image.
+            </p>
+        </section>
+
+        <section id="how-it-works">
+            <h2>How It Works</h2>
+            <p>
+                HTML works by wrapping content inside <strong>tags</strong>. A tag is a label wrapped
+                in angle brackets. Most tags come in pairs — an opening tag and a closing tag — with the
+                content sitting between them.
+            </p>
+            <p>
+                For example, a paragraph is written like this:
+            </p>
+            <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre>
+            <p>
+                The browser reads these tags and uses them to decide how to display the content.
+                It does not show the tags themselves — only the content inside them.
+            </p>
+        </section>
+
+        <section id="key-concepts">
+            <h2>Key Concepts</h2>
+
+            <h3>Tags and Elements</h3>
+            <p>
+                An <strong>element</strong> is the complete unit: the opening tag, the content, and the
+                closing tag together. Tags are just the markers — elements are the full structure.
+            </p>
+
+            <h3>Nesting</h3>
+            <p>
+                Tags can be placed inside other tags. This is called <em>nesting</em>. A list, for
+                example, contains multiple list items — each item is a child of the list container.
+            </p>
+
+            <h3>Attributes</h3>
+            <p>
+                Tags can carry extra information called <strong>attributes</strong>. Attributes are
+                written inside the opening tag and provide metadata about the element — things like
+                a link's destination, an image's source, or a language setting.
+            </p>
+
+            <h3>Common HTML Tags</h3>
+            <ul>
+                <li><strong>Headings</strong> — <code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code> define titles
+                    and subtitles</li>
+                <li><strong>Paragraphs</strong> — <code>&lt;p&gt;</code> wraps blocks of text</li>
+                <li><strong>Links</strong> — <code>&lt;a&gt;</code> creates clickable anchors to other pages or sections
+                </li>
+                <li><strong>Images</strong> — <code>&lt;img&gt;</code> embeds a photo or graphic</li>
+                <li><strong>Lists</strong> — <code>&lt;ul&gt;</code> for unordered lists, <code>&lt;ol&gt;</code> for
+                    ordered lists</li>
+                <li><strong>Sections</strong> — <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>,
+                    <code>&lt;footer&gt;</code> organize the page layout
+                </li>
+            </ul>
+
+            <h3>A Brief History</h3>
+            <ol>
+                <li><strong>1991</strong> — Tim Berners-Lee publishes the first version of HTML</li>
+                <li><strong>1995</strong> — HTML 2.0 becomes the first standardized version</li>
+                <li><strong>1997</strong> — HTML 4.0 introduces stylesheets and scripting support</li>
+                <li><strong>2008</strong> — Work on HTML5 begins, focused on modern web applications</li>
+                <li><strong>2014</strong> — HTML5 becomes the official W3C standard</li>
+            </ol>
+        </section>
+
+        <section id="resources">
+            <h2>Resources</h2>
+            <p>The best place to look up any HTML tag is the official documentation:</p>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs — HTML</a>
+                    — the most complete and reliable HTML reference</li>
+                <li><a href="https://html.spec.whatwg.org/" target="_blank">WHATWG HTML Living Standard</a> — the
+                    official HTML specification</li>
+                <li><a href="https://validator.w3.org/" target="_blank">W3C HTML Validator</a> — check your HTML for
+                    errors</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>Written by Kian Attar &mdash; HTML Course</p>
+    </footer>
+</body>
+
+</html>
